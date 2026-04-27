@@ -19,6 +19,8 @@ export interface Story {
   timeline: TimelineEvent[];
 }
 
+const base = import.meta.env.BASE_URL;
+
 export const mockStories: Story[] = [
   {
     id: 'leo-superhero',
@@ -26,7 +28,7 @@ export const mockStories: Story[] = [
     childAge: 7,
     wish: 'To be a superhero for a day',
     wishQuote: '"When I grow up, I want to save everyone — but today, I already am."',
-    heroImage: '/heroes/leo.jpg',
+    heroImage: `${base}heroes/leo.jpg`,
     location: 'Gotham City Experience Center, Chicago, IL',
     sponsor: 'Acme Corp.',
     sponsorTagline: 'Thank you for keeping the magic alive.',
@@ -43,7 +45,7 @@ export const mockStories: Story[] = [
     childAge: 9,
     wish: 'To meet her favorite pop star',
     wishQuote: '"Her music got me through every hospital night. Today, I finally get to say thank you."',
-    heroImage: '/heroes/amara.jpg',
+    heroImage: `${base}heroes/amara.jpg`,
     location: 'Madison Square Garden, New York, NY',
     sponsor: 'Harmony Health Group',
     sponsorTagline: 'Because every child deserves a standing ovation.',
@@ -60,7 +62,7 @@ export const mockStories: Story[] = [
     childAge: 6,
     wish: 'To be a real race car driver',
     wishQuote: '"I told the doctors I\'d be racing soon. Today, I\'m proving it."',
-    heroImage: '/heroes/noah.jpg',
+    heroImage: `${base}heroes/noah.jpg`,
     location: 'Daytona International Speedway, Daytona, FL',
     sponsor: 'FastTrack Industries',
     sponsorTagline: 'Full speed ahead for every dream.',
