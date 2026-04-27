@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official Make-A-Wish brand palette */
+  --color-maw-navy: #002B5C;
+  --color-maw-navy-dark: #001A3A;
+  --color-maw-red: #E31837;
+  --color-maw-red-light: #FF2D4A;
+  --color-maw-gold: #F5A623;
+  --color-maw-star: #FFD700;
+  --color-maw-blue: #0057A8;
+  --color-maw-light: #EAF2FF;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-red-glow: 0 0 20px rgba(227, 24, 55, 0.4);
+  --shadow-gold-glow: 0 0 20px rgba(245, 166, 35, 0.5);
+  --shadow-star-glow: 0 0 30px rgba(255, 215, 0, 0.6);
+  --shadow-navy-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    background-color: #001A3A;
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  /* Official MAW Glassmorphism */
+  .maw-glass {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .maw-glass-gold {
+    background: rgba(245, 166, 35, 0.1);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(245, 166, 35, 0.3);
+  }
+
+  .maw-glass-navy {
+    background: rgba(0, 43, 92, 0.6);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .maw-gradient {
+    background: linear-gradient(160deg, #001A3A 0%, #002B5C 50%, #003580 100%);
+  }
+
+  .star-burst {
+    background: radial-gradient(ellipse at 30% 20%, rgba(245,166,35,0.18) 0%, transparent 60%);
+  }
+}
